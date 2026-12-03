@@ -2,7 +2,7 @@
   "asia": {
     "country_code": "asia",
     "country_name": "亞洲",
-    "update_time": "2026-12-03 02:04:47",
+    "update_time": "2026-12-04 06:02:24",
     "data": {
       "platform": {
         "all": {
@@ -662,7 +662,7 @@
   "europe": {
     "country_code": "europe",
     "country_name": "歐洲",
-    "update_time": "2026-12-03 02:08:31",
+    "update_time": "2026-12-04 06:06:09",
     "data": {
       "platform": {
         "all": {
@@ -1310,7 +1310,7 @@
   "africa": {
     "country_code": "africa",
     "country_name": "非洲",
-    "update_time": "2026-12-03 02:12:14",
+    "update_time": "2026-12-04 06:09:52",
     "data": {
       "platform": {
         "all": {
@@ -1966,7 +1966,7 @@
   "north-america": {
     "country_code": "north-america",
     "country_name": "北美洲",
-    "update_time": "2026-12-03 02:15:56",
+    "update_time": "2026-12-04 06:13:35",
     "data": {
       "platform": {
         "all": {
@@ -2614,7 +2614,7 @@
   "tr": {
     "country_code": "tr",
     "country_name": "土耳其",
-    "update_time": "2026-12-03 02:19:39",
+    "update_time": "2026-12-04 06:17:17",
     "data": {
       "platform": {
         "all": {
@@ -3254,7 +3254,7 @@
   "ru": {
     "country_code": "ru",
     "country_name": "俄羅斯",
-    "update_time": "2026-12-03 02:23:21",
+    "update_time": "2026-12-04 06:20:59",
     "data": {
       "platform": {
         "all": {
@@ -3898,7 +3898,7 @@
   "br": {
     "country_code": "br",
     "country_name": "巴西",
-    "update_time": "2026-12-03 02:27:04",
+    "update_time": "2026-12-04 06:24:42",
     "data": {
       "platform": {
         "all": {
@@ -5148,7 +5148,7 @@
   "gr": {
     "country_code": "gr",
     "country_name": "希臘",
-    "update_time": "2026-12-03 02:34:33",
+    "update_time": "2026-12-04 06:31:54",
     "data": {
       "platform": {
         "all": {
@@ -5792,7 +5792,7 @@
   "fr": {
     "country_code": "fr",
     "country_name": "法國",
-    "update_time": "2026-12-03 02:38:14",
+    "update_time": "2026-12-04 06:35:36",
     "data": {
       "platform": {
         "all": {
