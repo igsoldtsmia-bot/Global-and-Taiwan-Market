@@ -1,7 +1,7 @@
 {
   "country_code": "ph",
   "country_name": "菲律賓",
-  "update_time": "2026-12-04 19:29:18",
+  "update_time": "2026-12-05 12:10:59",
   "data": {
     "platform": {
       "all": {
@@ -67,28 +67,7 @@
       },
       "desktop": {
         "url": "https://gs.statcounter.com/os-market-share/desktop/philippines",
-        "data": [
-          {
-            "name": "Windows",
-            "value": 87.23
-          },
-          {
-            "name": "macOS",
-            "value": 4.64
-          },
-          {
-            "name": "Linux",
-            "value": 3.95
-          },
-          {
-            "name": "OS X",
-            "value": 3.81
-          },
-          {
-            "name": "Chrome OS",
-            "value": 0.36
-          }
-        ]
+        "data": []
       },
       "tablet": {
         "url": "https://gs.statcounter.com/os-market-share/tablet/philippines",
