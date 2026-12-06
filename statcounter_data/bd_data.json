@@ -1,7 +1,7 @@
 {
   "country_code": "bd",
   "country_name": "孟加拉國",
-  "update_time": "2026-12-05 12:14:43",
+  "update_time": "2026-12-06 11:50:44",
   "data": {
     "platform": {
       "all": {
@@ -108,7 +108,28 @@
       },
       "tablet": {
         "url": "https://gs.statcounter.com/os-market-share/tablet/bangladesh",
-        "data": []
+        "data": [
+          {
+            "name": "Android",
+            "value": 62.92
+          },
+          {
+            "name": "iOS",
+            "value": 35.15
+          },
+          {
+            "name": "Linux",
+            "value": 0.99
+          },
+          {
+            "name": "BlackBerry OS",
+            "value": 0.93
+          },
+          {
+            "name": "Windows",
+            "value": 0.01
+          }
+        ]
       }
     },
     "browser_all": {
